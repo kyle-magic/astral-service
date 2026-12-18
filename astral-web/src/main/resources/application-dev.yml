@@ -8,9 +8,9 @@ spring:
       max-file-size: 100MB
       max-request-size: 100MB
   datasource:
-    url: jdbc:mysql://localhost:3306/astral?charset=utf8&loc=Local
+    url: jdbc:mysql://192.168.50.16:3306/astral?charset=utf8&loc=Local&useSSL=false&allowPublicKeyRetrieval=true
     username: root
-    password:
+    password: test123456
     driver-class-name: com.mysql.cj.jdbc.Driver
     hikari:
       minimum-idle: 5
@@ -21,8 +21,8 @@ spring:
       connection-test-query: SELECT 1
   redis:
     database: 0
-    host: localhost
-    port: 6379
+    host: 192.168.50.16
+    port: 16379
     password: ''
     lettuce:
       pool:
@@ -53,7 +53,7 @@ astral:
   uploadType: "local"
   # 资源目录
   # 本地资源目录
-  uploadDir: "D:/java/astral-service/static"
+  uploadDir: "D:/codespace/astral-service/static"
   # 又拍云资源目录
   #  uploadDir: "/static"
   ai:
@@ -78,6 +78,6 @@ upyun:
   # 又拍云加速域名
   domain: ??
 dev:
-  currentAbPath: "D:/java/astral-service"
-  cadDwgConverterAbPath: "D:/java/astral-service/static/lib/libredwg"
-  temporaryFolder: "D:/java/astral-service/static/tmp"
+  currentAbPath: "D:/codespace/astral-service"
+  cadDwgConverterAbPath: "D:/codespace/astral-service/static/lib/libredwg"
+  temporaryFolder: "D:/codespace/astral-service/static/tmp"
